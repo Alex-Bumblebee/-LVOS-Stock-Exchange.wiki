@@ -37,6 +37,22 @@ And for reset stock exchange (In this example the purse resets to zero every day
 
 `0 0 * * * php /home/LVOS_Treatment/reset.php`
 
+Cela pourrais ressemble à : 
+
+`*/10 * * * * php /home/LVOS_Treatment/cannabis-extasy.php`
+
+`*/10 * * * * php /home/LVOS_Treatment/cocaine-heroine.php`
+
+`*/10 * * * * php /home/LVOS_Treatment/fuel-bois.php`
+
+`*/10 * * * * php /home/LVOS_Treatment/saumon-or.php`
+
+`*/10 * * * * php /home/LVOS_Treatment/thon-fer.php`
+
+`*/10 * * * * php /home/LVOS_Treatment/thonrouge-diamant.php`
+
+`0 0 * * * php /home/LVOS_Treatment/reset.php`
+
 Here is your scholarship is now dynamic we will see later to configure the parameters of price variation
 
 3. **Change Database SQL informations**
