@@ -69,6 +69,10 @@ This step is not mandatory, I could not tell you exactly how to setup a website 
 
 Put files in the `/LVOS_WebSite Stock Exchange` folder either at root of your site or in a folder called `stock_exchange` for example to access it by spanking _www.site.com/strock_exchange_ for example. Up to you.
 
+Configure the values for the database, know that the page can contain a different database .. finally you have surely understood. I put an example in the menu with a little reflection you can easily make a menu with multiple server connected to several base if necessary. The configuration file is located in /pass/database.php or /pass/database2.php for another server. Copy / Paste to do other stock exchange according to the servers.
+
+More information in the configuration section of the wiki.
+
 ## Others
 
 I would not be responsible for any problems
